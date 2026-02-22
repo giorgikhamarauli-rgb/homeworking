@@ -1,0 +1,48 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none ;
+}
+
+
+.header {
+    background-color: plum;
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    justify-content:space-evenly;
+    width: 1440px;
+    height: 200px;
+    border: 2px solid black;
+}
+
+
+.container {
+    margin: 0 auto;
+    padding: 0 16px;
+    
+}
+
+
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+
+.nav  a {
+    display: flex;
+    background-color: palevioletred;
+    border-radius: 15px;
+    padding: 15px;
+    transition: .3s;
+    text-shadow: 3px 3px 3px aqua;
+}
+
+
+
+.nav a:hover {
+    color: red;
+
+}
